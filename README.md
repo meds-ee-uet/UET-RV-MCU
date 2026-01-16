@@ -1,7 +1,7 @@
 # UET-RVMCU
 ## Overview
 
-The UET-RVMCU project is funded under [LFX Mentorship Program Spring 2024]([url](https://mentorship.lfx.linuxfoundation.org/project/a658f72f-c2e9-44a5-8f2f-76da3892644a)). This project aims to enhance the capabilities of the existing [UETRV_Pcore RISC-V core]([url](https://github.com/ee-uet/UETRV-PCore)), transforming it into a versatile and feature-rich open-source microcontroller. The core (UETRV_Pcore) is RV32IMA Linux-compatible and Privilege Architecture 1.10 compliant. Our vision is to provide a comprehensive RISC-V MCU solution accessible to the open-source community.
+The UET-RVMCU project is funded under [LFX Mentorship Program Spring 2024]([url](https://mentorship.lfx.linuxfoundation.org/project/a658f72f-c2e9-44a5-8f2f-76da3892644a)). This project aims to enhance the capabilities of the existing [UETRV_Pcore RISC-V core]([url](https://github.com/ee-uet/UETRV-PCore)), transforming it into a versatile and feature-rich open-source microcontroller. The core (UETRV_PCore) is RV32IMA Linux-compatible and Privilege Architecture 1.10 compliant. Our vision is to provide a comprehensive RISC-V MCU solution accessible to the open-source community.
 
 <p align="center">
 <img width=200 height=200
@@ -9,7 +9,7 @@ src='https://github.com/user-attachments/assets/aa4b2a58-3c5e-4148-b6b4-2713afd6
 </p>
 
 ## Description
-UETRV-PCore with a few modifications has been used as the Processor Core.
+UETRV_PCore with a few modifications has been used as the Processor Core.
 
 <p align="center">
 <img width=300 height=300
@@ -140,7 +140,7 @@ Once the bitstream is generated, ensure the FPGA is connected to your computer a
 make update_bit
 ```
 
-### S. Do Everything in a single command
+### 5. Do Everything in a single command
 You can do all the above steps in a single command by running
 ```bash
 make fpga BOARD=NexysA7
