@@ -45,10 +45,10 @@ logic [`XLEN-1:0]            amo_wrb_data;
 
 // A-Extension signals
 type_amo_ops_e               amo_ops;              // Signal added for AMO instructions
-logic                        is_amo;               // A flag to check if the current instruction is ANO
+logic                        is_amo;               // A flag to check if the current instruction is AMO
 logic                        is_lr;                // A flag to check if current instruction is LR.
 logic [31:0]                 amo_buffer_data_ff;   // Signal used for latching the buffer data.
-logic [31:0]                 amo_buffer_addr_ff;   // Signal used for latching the buffer data
+logic [31:0]                 amo_buffer_addr_ff;   // Signal used for latching the buffer address
 logic [31:0]                 amo_operand_a;        // To fetch amo operand1 (i.e, value from data memory)
 logic [31:0]                 amo_operand_a_ff;     // Signal used for latching the value of amo_operand_a
 logic [31:0]                 amo_operand_b;        // To fetch amo operand2 (i.e, data from register file pointed by rs2)
@@ -103,7 +103,7 @@ assign is_sc  = amo_ops == AMO_OPS_SC;     // Assignment of is_sc
                                            //           (0 if successfull, 1 if unsuccessfull)
                                            //       4b. lsu2wrb_ctrl.rd_wrb_sel will become equal to RD_WRB_ALU (1)
                                            //       4c. lsu2wrb_ctrl.rd_wr_req will be set (1). REMEMBER: for normal
-                                           //           store, it was zero as there is no write basck for normal store
+                                           //           store, it was zero as there is no write back for normal store
 
 // Prepare the AMO operands                        
 assign amo_operand_b = lsu2amo_data.rs2_operand;
